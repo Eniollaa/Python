@@ -1,0 +1,2 @@
+eni = "hello"
+print(eni)
